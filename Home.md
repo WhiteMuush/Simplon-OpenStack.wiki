@@ -33,7 +33,10 @@ three control nodes. Nothing here should be copied into production.
 - **[Makefile](Makefile)** every target, in the order you will use them
 - **[How it works](How-it-works)** what happens between `make one-shot` and a
   running instance
+- **[Terraform layout](Terraform-layout)** why three stacks, and how to reason
+  about your own
 - **[Troubleshooting](Troubleshooting)** the failures this lab actually hit
+- **[References](References)** the documentation that matters
 
 ## The short version
 
